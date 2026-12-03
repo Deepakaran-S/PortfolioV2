@@ -10,7 +10,7 @@ export default function Hero() {
   const exp = getExperience();
   const st = useRef({ role: 0, char: 0, dir: 1, pause: 0 });
 
-  useEffect(() => {
+  useEffect(() => { 
     const id = setInterval(() => {
       const s = st.current;
       if (s.pause > 0) { s.pause--; return; }
@@ -26,6 +26,7 @@ export default function Hero() {
     return () => clearInterval(id);
   }, []);
 
+  
   return (
     <section style={{ position: "relative", overflow: "hidden", background: "var(--surface-base)" }}>
       {/* lime mesh field */}
